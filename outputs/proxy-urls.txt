@@ -3,7 +3,7 @@ hysteria://38.6.222.131:11008/?protocol=udp&insecure=NaN&peer=bing.com&auth=dong
 hysteria://38.6.222.132:11008/?protocol=udp&insecure=NaN&peer=bing.com&auth=dongtaiwang.com&upmbps=50&downmbps=200&alpn=h3&obfs=#US-hysteria | 2-1
 hysteria://204.202.24.20:35678/?protocol=udp&insecure=NaN&peer=www.bing.com&auth=dongtaiwang.com&upmbps=50&downmbps=200&alpn=h3&obfs=#US-hysteria | 3-1
 hysteria://204.202.24.20:35678/?protocol=udp&insecure=NaN&peer=www.bing.com&auth=dongtaiwang.com&upmbps=50&downmbps=200&alpn=h3&obfs=#US-hysteria | 4-1
-hysteria://62.210.124.132:24667/?protocol=udp&insecure=NaN&peer=bing.com&auth=dongtaiwang.com&upmbps=50&downmbps=200&alpn=h3&obfs=#FR-hysteria | 5-1
+hysteria://62.210.70.191:24667/?protocol=udp&insecure=NaN&peer=bing.com&auth=dongtaiwang.com&upmbps=50&downmbps=200&alpn=h3&obfs=#FR-hysteria | 5-1
 hysteria2://dongtaiwang.com@2001:bc8:32d7:17b::10:22000/?sni=www.microsoft.com&insecure=NaN#FR-hysteria2 | 6-1
 hysteria2://dongtaiwang.com@2001:bc8:32d7:17b::11:22000/?sni=www.microsoft.com&insecure=NaN#FR-hysteria2 | 7-1
 hysteria2://dongtaiwang.com@2001:bc8:32d7:17b::12:22000/?sni=www.microsoft.com&insecure=NaN#FR-hysteria2 | 8-1
