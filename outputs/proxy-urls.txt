@@ -1,8 +1,8 @@
 hysteria://5.83.129.143:26691/?protocol=udp&insecure=NaN&peer=apple.com&auth=dongtaiwang.com&upmbps=50&downmbps=200&alpn=h3&obfs=#DE-hysteria | 0-1
 hysteria://38.6.222.131:11008/?protocol=udp&insecure=NaN&peer=bing.com&auth=dongtaiwang.com&upmbps=50&downmbps=200&alpn=h3&obfs=#US-hysteria | 1-1
 hysteria://38.6.222.132:11008/?protocol=udp&insecure=NaN&peer=bing.com&auth=dongtaiwang.com&upmbps=50&downmbps=200&alpn=h3&obfs=#US-hysteria | 2-1
-hysteria://204.202.24.20:35678/?protocol=udp&insecure=NaN&peer=www.bing.com&auth=dongtaiwang.com&upmbps=50&downmbps=200&alpn=h3&obfs=#US-hysteria | 3-1
-hysteria://204.202.24.20:35678/?protocol=udp&insecure=NaN&peer=www.bing.com&auth=dongtaiwang.com&upmbps=50&downmbps=200&alpn=h3&obfs=#US-hysteria | 4-1
+hysteria://204.202.24.21:35678/?protocol=udp&insecure=NaN&peer=www.bing.com&auth=dongtaiwang.com&upmbps=50&downmbps=200&alpn=h3&obfs=#US-hysteria | 3-1
+hysteria://204.202.24.22:35678/?protocol=udp&insecure=NaN&peer=www.bing.com&auth=dongtaiwang.com&upmbps=50&downmbps=200&alpn=h3&obfs=#US-hysteria | 4-1
 hysteria://62.210.70.191:33221/?protocol=udp&insecure=NaN&peer=bing.com&auth=dongtaiwang.com&upmbps=50&downmbps=200&alpn=h3&obfs=#FR-hysteria | 5-1
 hysteria://62.210.70.191:33221/?protocol=udp&insecure=NaN&peer=bing.com&auth=dongtaiwang.com&upmbps=50&downmbps=200&alpn=h3&obfs=#FR-hysteria | 6-1
 hysteria://62.210.70.191:33221/?protocol=udp&insecure=NaN&peer=bing.com&auth=dongtaiwang.com&upmbps=50&downmbps=200&alpn=h3&obfs=#FR-hysteria | 7-1
